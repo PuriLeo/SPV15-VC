@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "F:\\WorkSoft\\NucleiStudio_IDE_202502-win64\\NucleiStudio\\toolchain\\gcc\\riscv64-unknown-elf\\include\\",
+                "F:\\WorkSoft\\NucleiStudio_IDE_202502-win64\\NucleiStudio\\toolchain\\gcc\\riscv64-unknown-elf\\include\\libncrt\\",
+                "F:\\WorkSoft\\NucleiStudio_IDE_202502-win64\\NucleiStudio\\toolchain\\gcc\\riscv64-unknown-elf\\include\\machine\\",
+                "F:\\WorkSoft\\NucleiStudio_IDE_202502-win64\\NucleiStudio\\toolchain\\gcc\\riscv64-unknown-elf\\include\\newlib-nano\\",
+                "F:\\WorkSoft\\NucleiStudio_IDE_202502-win64\\NucleiStudio\\toolchain\\gcc\\riscv64-unknown-elf\\include\\ssp\\",
+                "F:\\WorkSoft\\NucleiStudio_IDE_202502-win64\\NucleiStudio\\toolchain\\gcc\\riscv64-unknown-elf\\include\\sys\\",
+                "F:\\WorkSoft\\NucleiStudio_IDE_202502-win64\\NucleiStudio\\toolchain\\gcc\\riscv64-unknown-elf\\include\\c++\\14.2.1\\"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "windowsSdkVersion": "10.0.26100.0",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-msvc-x64"
+        }
+    ],
+    "version": 4
+}
